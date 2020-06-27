@@ -29,7 +29,7 @@ Known bugs, if any:
 <a name="nowPlayingView">
 
 ### NowPlayingView.swift
-Originally, the implementation of NowPlayingView was in the <a href="#homeViewController">HomeViewController</a>, but was moved to its own class for code cleanliness and readability. NowPlayingView offers an elegant, information-rich view that is dismissable as if the user would like to move around the app.
+Originally, the implementation of NowPlayingView was in the since-removed SongViewController file, but was converted into a UIView for animation and modularity purposes. NowPlayingView offers an elegant, information-rich view that is dismissable if the user would like to move around the app.
 
 Purposes:
 - Show currently playing song
