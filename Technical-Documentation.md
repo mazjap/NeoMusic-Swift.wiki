@@ -1,4 +1,4 @@
-Community Calendar iOS individual file explanation
+NeoMusic iOS individual file explanation
 
 ## Quick Navigation
 1. <a href="#viewControllers">View Controllers</a>
