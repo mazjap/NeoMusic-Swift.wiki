@@ -13,7 +13,7 @@
 <a name="about">
 <h2>NeoMusic</h2>
 
-Welcome to NeoMusic, an open-sourced iOS application made to bridge the gap between music apps and keep all songs in one place. Built on Spotify's [iOS API][Spotify], Apple's [MediaPlayer Framework][mediaplayer], ~~and SoundCloud's [iOS SDK][soundcloud]~~. This wiki is for developers who currently are or would like to contribute to the Community Calendar project.
+Welcome to NeoMusic, an open-sourced iOS application made to bridge the gap between music apps and keep all songs in one place. Built on Spotify's [iOS API][Spotify], Apple's [MediaPlayer Framework][mediaplayer], ~~and SoundCloud's [iOS SDK][soundcloud]~~. This wiki is for developers who currently are or would like to contribute to this project.
 
 <a name="contact">
 
